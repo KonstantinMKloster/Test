@@ -1,5 +1,5 @@
 {
-  "startedAt": "2026-12-04T07:31:12.442Z",
+  "startedAt": "2026-12-04T20:18:46.043Z",
   "channels": [
     {
       "name": "Clownswelt",
@@ -10,7 +10,7 @@
     {
       "name": "DerDara",
       "checked": 5,
-      "new": 4,
+      "new": 2,
       "error": null
     },
     {
@@ -26,7 +26,7 @@
       "error": null
     }
   ],
-  "newEntries": 15,
+  "newEntries": 13,
   "errors": [],
-  "finishedAt": "2026-12-04T07:31:45.988Z"
+  "finishedAt": "2026-12-04T20:19:10.920Z"
 }
