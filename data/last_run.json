@@ -1,16 +1,16 @@
 {
-  "startedAt": "2026-12-05T06:00:14.064Z",
+  "startedAt": "2026-12-05T19:52:12.448Z",
   "channels": [
     {
       "name": "Clownswelt",
       "checked": 5,
-      "new": 0,
+      "new": 1,
       "error": null
     },
     {
       "name": "DerDara",
       "checked": 5,
-      "new": 0,
+      "new": 1,
       "error": null
     },
     {
@@ -22,11 +22,11 @@
     {
       "name": "NIUS",
       "checked": 5,
-      "new": 1,
+      "new": 5,
       "error": null
     }
   ],
-  "newEntries": 1,
+  "newEntries": 7,
   "errors": [],
-  "finishedAt": "2026-12-05T06:00:17.041Z"
+  "finishedAt": "2026-12-05T19:52:29.452Z"
 }
