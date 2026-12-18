@@ -1,10 +1,10 @@
 {
-  "startedAt": "2026-12-18T03:56:23.925Z",
+  "startedAt": "2026-12-18T11:58:38.779Z",
   "channels": [
     {
       "name": "Clownswelt",
       "checked": 5,
-      "new": 0,
+      "new": 3,
       "error": null
     },
     {
@@ -22,11 +22,11 @@
     {
       "name": "NIUS",
       "checked": 5,
-      "new": 0,
+      "new": 5,
       "error": null
     }
   ],
-  "newEntries": 0,
+  "newEntries": 8,
   "errors": [],
-  "finishedAt": "2026-12-18T03:56:25.183Z"
+  "finishedAt": "2026-12-18T11:58:56.727Z"
 }
