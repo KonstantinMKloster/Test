@@ -1,17 +1,17 @@
 {
-  "startedAt": "2026-12-31T04:59:54.949Z",
+  "startedAt": "2026-12-31T13:53:54.096Z",
   "channels": [
     {
       "name": "Clownswelt",
-      "checked": 0,
-      "new": 0,
-      "error": "RSS-Feed für UCXJBRgiZRZvfilIGQ4wN5CQ fehlgeschlagen: HTTP 503"
+      "checked": 5,
+      "new": 2,
+      "error": null
     },
     {
       "name": "DerDara",
-      "checked": 0,
+      "checked": 5,
       "new": 0,
-      "error": "RSS-Feed für UC-75V7JVPyuhsdJnPJCP2GQ fehlgeschlagen: HTTP 503"
+      "error": null
     },
     {
       "name": "HeyWolfi",
@@ -21,25 +21,12 @@
     },
     {
       "name": "NIUS",
-      "checked": 0,
-      "new": 0,
-      "error": "RSS-Feed für UCQGqiGhMjc_p4lZEhSTb12g fehlgeschlagen: HTTP 503"
+      "checked": 5,
+      "new": 3,
+      "error": null
     }
   ],
-  "newEntries": 0,
-  "errors": [
-    {
-      "channel": "Clownswelt",
-      "error": "RSS-Feed für UCXJBRgiZRZvfilIGQ4wN5CQ fehlgeschlagen: HTTP 503"
-    },
-    {
-      "channel": "DerDara",
-      "error": "RSS-Feed für UC-75V7JVPyuhsdJnPJCP2GQ fehlgeschlagen: HTTP 503"
-    },
-    {
-      "channel": "NIUS",
-      "error": "RSS-Feed für UCQGqiGhMjc_p4lZEhSTb12g fehlgeschlagen: HTTP 503"
-    }
-  ],
-  "finishedAt": "2026-12-31T04:59:55.376Z"
+  "newEntries": 5,
+  "errors": [],
+  "finishedAt": "2026-12-31T13:54:06.145Z"
 }
